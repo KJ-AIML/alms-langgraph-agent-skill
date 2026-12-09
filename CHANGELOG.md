@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.1 — 2026-12-09
+
+- Description now starts with "Use when" so hosts know when to load the skill. No behaviour change.
+
 ## 0.4.0 — 2026-06-28
 
 - Skill is now profile-aware: reads `[tool.alms]` from `pyproject.toml` before generating code.
