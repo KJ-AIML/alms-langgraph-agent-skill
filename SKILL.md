@@ -1,7 +1,7 @@
 ---
 name: alms-langgraph-agent
-description: Build or review ALMS Python FastAPI LangGraph/LangChain agent workflows with action/usecase orchestration, prompt managers, structured outputs, approved memory, human review loops, and production reliability guardrails.
-version: 0.4.0
+description: Use when building or reviewing ALMS Python FastAPI LangGraph/LangChain agent workflows with action/usecase orchestration, prompt managers, structured outputs, approved memory, human review loops, and production reliability guardrails.
+version: 0.4.1
 compatible_with: "alms >=0.3.0"
 ---
 

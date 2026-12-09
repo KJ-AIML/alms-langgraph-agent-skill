@@ -12,7 +12,7 @@ npx skills add KJ-AIML/alms-langgraph-agent-skill
 
 ## Compatibility
 
-- Skill version: `0.4.0`
+- Skill version: `0.4.1`
 - Compatible with: `alms >=0.3.0`
 
 Use this public skill for LangGraph/LangChain agent workflows. Use the bundled `.agents/skills/alms-dev` skill from the `alms` repo for normal backend changes such as endpoints, usecases, actions, repositories, providers, settings, middleware, tests, and docs.
